@@ -1,0 +1,120 @@
+[
+    {
+        "name": "U-11",
+        "level": 15,
+        "attack": 125,
+        "health": 10000,
+        "max_health": 10000,
+        "crit_rate": 25,
+        "crit_damage": 50
+    },
+    {
+        "name": "U-10",
+        "level": 20,
+        "attack": 150,
+        "health": 15000,
+        "max_health": 15000,
+        "crit_rate": 25,
+        "crit_damage": 25
+    },
+    {
+        "name": "U-09",
+        "level": 50,
+        "attack": 500,
+        "health": 75000,
+        "max_health": 75000,
+        "crit_rate": 25,
+        "crit_damage": 50
+    },
+    {
+        "name": "U-08",
+        "level": 100,
+        "attack": 600,
+        "health": 150000,
+        "max_health": 150000,
+        "crit_rate": 25,
+        "crit_damage": 50
+    },
+    
+    {
+        "name": "U-07",
+        "level": 200,
+        "attack": 1000,
+        "health": 300000,
+        "max_health": 300000,
+        "crit_rate": 50,
+        "crit_damage": 100
+    },
+    {
+        "name": "U-06",
+        "level": 300,
+        "attack": 1500,
+        "health": 500000,
+        "max_health": 500000,
+        "crit_rate": 50,
+        "crit_damage": 100
+    },
+    {
+        "name": "U-05",
+        "level": 400,
+        "attack": 3000,
+        "health": 1000000,
+        "max_health": 1000000,
+        "crit_rate": 50,
+        "crit_damage": 100
+    },
+    {
+        "name": "U-04",
+        "level": 500,
+        "attack": 5000,
+        "health": 2000000,
+        "max_health": 2000000,
+        "crit_rate": 50,
+        "crit_damage": 100
+    },
+    {
+        "name": "U-03",
+        "level": 600,
+        "attack": 7500,
+        "health": 5000000,
+        "max_health": 5000000,
+        "crit_rate": 75,
+        "crit_damage": 100
+    },
+    {
+        "name": "U-02",
+        "level": 700,
+        "attack": 10000,
+        "health": 5000000,
+        "max_health": 5000000,
+        "crit_rate": 75,
+        "crit_damage": 150
+    },
+    {
+        "name": "U-01",
+        "level": 800,
+        "attack": 30000,
+        "health": 50000000,
+        "max_health": 50000000,
+        "crit_rate": 50,
+        "crit_damage": 250
+    },
+    {
+        "name": "U-00 B",
+        "level": 1000,
+        "attack": 100000,
+        "health": 1000000000,
+        "max_health": 1000000000,
+        "crit_rate": 50,
+        "crit_damage": 250
+    },
+    {
+        "name": "U-00 A",
+        "level": 2000,
+        "attack": 200000,
+        "health": 5000000000,
+        "max_health": 5000000000,
+        "crit_rate": 50,
+        "crit_damage": 250
+    }
+]
